@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Registro de Usuario</title>
+
+  <style>
+    /* =========================
+       ESTILO TIPO INTEF
+    ========================== */
+
+    body{
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+      background:#f4f7fa;
+      color:#2c3e50;
+    }
+
+    /* ENCABEZADO */
+    header{
+      background:#005b96;
+      color:white;
+      padding:20px 40px;
+      box-shadow:0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    header h1{
+      margin:0;
+      font-size:28px;
+      font-weight:600;
+    }
+
+    /* CONTENEDOR PRINCIPAL */
+    .contenedor{
+      max-width:700px;
+      margin:50px auto;
+      background:white;
+      padding:40px;
+      border-radius:12px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.08);
+    }
+
+    .contenedor h2{
+      color:#005b96;
+      margin-bottom:30px;
+      font-size:26px;
+      border-bottom:3px solid #e3eaf2;
+      padding-bottom:10px;
+    }
+
+    /* FORMULARIO */
+    .grupo{
+      margin-bottom:25px;
+    }
+
+    label{
+      display:block;
+      margin-bottom:8px;
+      font-weight:bold;
+      color:#34495e;
+    }
+
+    input{
+      width:100%;
+      padding:14px;
+      border:1px solid #cfd8e3;
+      border-radius:8px;
+      font-size:16px;
+      background:#fafbfd;
+      transition:0.3s;
+      box-sizing:border-box;
+    }
+
+    input:focus{
+      outline:none;
+      border-color:#005b96;
+      box-shadow:0 0 5px rgba(0,91,150,0.3);
+      background:white;
+    }
+
+    /* BOTÓN */
+    .boton{
+      background:#005b96;
+      color:white;
+      border:none;
+      padding:14px 25px;
+      font-size:16px;
+      border-radius:8px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .boton:hover{
+      background:#0074c2;
+    }
+
+    /* PIE DE PÁGINA */
+    footer{
+      text-align:center;
+      padding:20px;
+      color:#7f8c8d;
+      font-size:14px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width:768px){
+
+      .contenedor{
+        margin:20px;
+        padding:25px;
+      }
+
+      header{
+        padding:20px;
+      }
+
+      header h1{
+        font-size:22px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- ENCABEZADO -->
+  <header>
+    <h1>Portal Educativo</h1>
+  </header>
+
+  <!-- CONTENIDO -->
+  <main class="contenedor">
+
+    <h2>Registro de Persona</h2>
+
+    <form>
+
+      <div class="grupo">
+        <label for="nombre">Nombre completo</label>
+        <input 
+          type="text" 
+          id="nombre" 
+          name="nombre"
+          placeholder="Ingrese su nombre completo"
+        >
+      </div>
+
+      <div class="grupo">
+        <label for="direccion">Dirección</label>
+        <input 
+          type="text" 
+          id="direccion" 
+          name="direccion"
+          placeholder="Ingrese su dirección"
+        >
+      </div>
+
+      <button type="submit" class="boton">
+        Guardar Información
+      </button>
+
+    </form>
+
+  </main>
+
+  <!-- PIE -->
+  <footer>
+    © 2026 Plataforma Educativa
+  </footer>
+
+</body>
+</html>
